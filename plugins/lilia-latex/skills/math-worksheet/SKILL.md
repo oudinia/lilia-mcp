@@ -1,6 +1,6 @@
 ---
 name: math-worksheet
-description: Make a clean maths worksheet, exam, exercise sheet or lesson handout as a PDF from a teacher's notes, a photo or a description, with real formulas. Use when a teacher or student wants exercises, solutions or lecture notes typeset with equations.
+description: Make a maths worksheet, exam, test, exercise sheet, problem set or lesson handout as a PDF, from a teacher's notes, a photo or a description, with real formulas and, if wanted, a separate sheet of solutions. Use when a teacher or student wants exercises, homework or solutions typeset with equations.
 license: MIT
 ---
 

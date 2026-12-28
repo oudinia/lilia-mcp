@@ -7,12 +7,13 @@ Write papers, theses and maths worksheets in LaTeX without writing LaTeX. You sa
 | Skill | Ask for example |
 |---|---|
 | **latex-paper** | "Write up these results as a short paper and give me the .tex file" |
+| | "This .tex file doesn't compile. Repair it and give me the PDF" |
 | **word-to-latex** | "Turn this Word file into LaTeX, with its equations" |
 | **journal-format** | "My paper was rejected. Put it into IEEE's journal format" |
 | **real-references** | "Add these DOIs to my bibliography, and tell me which don't exist" |
-| **math-worksheet** | "Make a one-page exercise sheet from my notes on integrals" |
+| **math-worksheet** | "Make a one-page exercise sheet from my notes on integrals, and the solutions apart" |
 
-You get a paper you can open and edit in Lilia, and files to take away: `.tex`, a `.zip` for Overleaf, Word or PDF.
+You get a paper you can open and edit in Lilia, and files to take away: `.tex`, a `.zip` for Overleaf, a PDF, or Word (with bought credits).
 
 ## What you need
 

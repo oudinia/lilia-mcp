@@ -8,7 +8,7 @@ license: MIT
 
 1. **Bring the file in.** With the file at hand: `import_document` with its name and its content in base64. If you can't pass the file on, `start_import` gives a link where the person drops it; then follow it with `import_status`.
 2. **Read what came in** with `get_outline`, and the `warnings` of the import. Compare with what the person told you: headings, number of formulas, tables, pictures.
-3. **Say what didn't come in, before anything else.** Formulas made with MathType or the old equation editor aren't read; their place is marked in the text. Citations from Zotero, Mendeley or EndNote arrive as text. Pictures in EMF or TIFF are missing.
+3. **Say what didn't come in, before anything else.** Formulas made with MathType or the old equation editor aren't read; their place is marked in the text. Citations from Zotero, Mendeley or EndNote arrive as text. Drawings in EMF or WMF are missing.
 4. `check_document`, and repair what it names.
 5. For a journal, continue with the skill journal-format. Else `export_document` with `format: "zip"`: main.tex with its pictures, ready for Overleaf.
 

@@ -1,6 +1,6 @@
 ---
 name: real-references
-description: Add references that really exist, looked up by DOI, arXiv id or ISBN, and cite them in the paper. Use when somebody asks for citations, a bibliography, BibTeX or sources, or worries that an AI made references up.
+description: Add references that really exist, looked up by DOI, arXiv id or ISBN, and cite them in the paper. Use when somebody asks for citations, a bibliography, BibTeX or sources, wants to check whether references are real, or worries that an AI made them up.
 license: MIT
 ---
 

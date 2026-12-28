@@ -8,7 +8,7 @@
   "repository": "https://github.com/oudinia/lilia-mcp",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "keywords": ["latex", "thesis", "paper", "equations", "math", "word", "citations", "bibtex", "overleaf", "pdf"],
+  "keywords": ["latex", "thesis", "paper", "equations", "math", "word", "citations", "bibtex", "overleaf", "pdf", "references", "doi", "docx", "ieee", "worksheet", "accessibility"],
   "documentationUrl": "https://liliaeditor.com/help",
   "supportUrl": "https://liliaeditor.com/help",
   "privacyPolicyUrl": "https://editor.liliaeditor.com/legal/privacy",
