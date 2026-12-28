@@ -23,7 +23,7 @@ A free Lilia account: Claude asks you to sign in the first time. Some actions us
 
 The plugin holds five text files with instructions, and the address of Lilia's connector, `https://editor.liliaeditor.com/api/mcp`. It runs no program on your computer and changes no settings.
 
-What Claude writes into your paper, and the files you give it to import, are sent to Lilia and stored in your account, until you delete them. References are looked up by their DOI, arXiv id or ISBN at Crossref, arXiv and Open Library. PDFs, scans and photos that you import are read by Mathpix. Nothing is sent anywhere else by this plugin. [Privacy](https://editor.liliaeditor.com/legal/privacy).
+What Claude writes into your paper, and the files you give it to import, are sent to Lilia and stored in your account, until you delete them. References are looked up by their DOI, arXiv id or ISBN at Crossref, DataCite, arXiv and Open Library. PDFs, scans and photos that you import are read by Mathpix. Nothing is sent anywhere else by this plugin. [Privacy](https://editor.liliaeditor.com/legal/privacy).
 
 ## Help
 
