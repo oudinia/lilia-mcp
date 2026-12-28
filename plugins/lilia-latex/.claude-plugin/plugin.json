@@ -1,0 +1,15 @@
+{
+  "name": "lilia-latex",
+  "displayName": "Lilia LaTeX",
+  "version": "1.0.0",
+  "description": "Write papers, theses and maths worksheets in LaTeX without writing LaTeX: Word to LaTeX, journal formats, real references by DOI, compiled PDF and .tex files.",
+  "author": { "name": "Lilia", "email": "contact@liliaeditor.com", "url": "https://liliaeditor.com" },
+  "homepage": "https://liliaeditor.com",
+  "license": "MIT",
+  "icon": "./logo.png",
+  "keywords": ["latex", "thesis", "paper", "equations", "math", "word", "citations", "bibtex", "overleaf", "pdf"],
+  "documentationUrl": "https://liliaeditor.com/help",
+  "supportUrl": "https://liliaeditor.com/help",
+  "privacyPolicyUrl": "https://editor.liliaeditor.com/legal/privacy",
+  "termsOfServiceUrl": "https://editor.liliaeditor.com/legal/terms"
+}

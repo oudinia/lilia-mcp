@@ -2,6 +2,10 @@
 
 All notable changes to this documentation repository are listed here. The hosted MCP server is versioned separately; the “Server version” line records the server version these docs describe.
 
+## 2026-12-28
+
+- A Claude plugin in `plugins/lilia-latex`: the connector and five skills. MIT licence for this folder.
+
 ## Unreleased
 
 - `whoami`, `start_bulk_import` and `bulk_import_status` added. 36 tools.

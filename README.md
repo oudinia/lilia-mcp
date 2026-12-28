@@ -56,6 +56,14 @@ The same file lives at the root of this repository as [`.mcp.json`](.mcp.json) (
 
 In Claude, add a custom connector and paste `https://editor.liliaeditor.com/api/mcp`. Sign in to Lilia when asked, and click **Allow**. Step-by-step screens for Claude and other connector apps are in [`examples/claude-custom-connector.md`](examples/claude-custom-connector.md) and at [editor.liliaeditor.com/connect](https://editor.liliaeditor.com/connect).
 
+### Claude plugin
+
+[`plugins/lilia-latex`](plugins/lilia-latex) holds this connector together with five skills: papers in LaTeX, Word to LaTeX, journal formats, references looked up by DOI, and maths worksheets. To try it in Claude Code:
+
+```bash
+claude --plugin-dir ./plugins/lilia-latex
+```
+
 ### Claude Code
 
 ```sh

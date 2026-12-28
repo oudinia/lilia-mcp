@@ -1,0 +1,34 @@
+---
+name: latex-paper
+description: Write or edit a paper, article, report or thesis in LaTeX that compiles, and hand over the .tex file, an Overleaf .zip or a PDF. Use when somebody asks for LaTeX, a .tex file, a research paper, a thesis chapter, or a PDF with equations, tables and figures, and doesn't want to fix LaTeX by hand.
+license: MIT
+---
+
+# A paper in LaTeX that compiles
+
+The paper lives in Lilia: blocks the person can edit on a page, with real LaTeX underneath. Lilia compiles it, so you never hand over LaTeX that nobody has tried.
+
+## A new paper
+
+1. Settle what isn't said: the subject, the kind (article, report, book), the language. Ask only what you can't take from the conversation.
+2. `create_document` with the title, and the first draft in `content` as ordinary LaTeX body text: `\section{…}`, paragraphs, `equation` and `align`, `table` with `tabular`, lists. No `\documentclass` and no packages: Lilia writes the preamble.
+3. `check_document`. Read `problems`. Repair each with `edit_block`, then check again. Don't say that it compiles before it does.
+4. Give the person the link to the paper, as its title, and one sentence on what is in it.
+
+## A paper that exists
+
+`list_documents` or `search_document` to find it, `get_outline` for the block ids, then the smallest change that does it: `edit_block`, `add_block`, `add_section`. Rewrite a whole paper only when asked to. Every edit can be taken back with `restore_version`; say so after a large one.
+
+## The file
+
+- "the .tex file": `export_document` with `format: "tex"`.
+- pictures or references too, or "for Overleaf": `format: "zip"`.
+- a PDF: `format: "pdf"`. For readers who use a screen reader: `accessible: true`.
+
+Give the link as a named link and say that it works for 15 minutes.
+
+## Rules
+
+- Their facts, numbers and results are theirs. Never invent data, results or quotations to fill a section: write what is missing in square brackets, and say where.
+- References go in only through `add_reference` (see the skill real-references).
+- Replies say how many Lilia credits an action used and how many are left. Say it in half a sentence at the end, and before a long job tell the person when the credits won't be enough. `whoami` shows them.
