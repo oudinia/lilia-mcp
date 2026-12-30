@@ -24,3 +24,7 @@ license: MIT
 5. `export_document` with `format: "zip"`, also when something is still missing, if the person wants it: then say first what the journal would send back. The link works for 15 minutes.
 
 `set_venue` with an empty profile takes the format off again. The author's words don't change. Page limits and word counts are set by each journal: tell the person to check its guide for authors.
+
+## If Lilia's tools aren't there
+
+Then the person hasn't signed in yet. Say so in one sentence, before anything else: in Claude Code they type `/mcp`, choose `plugin:lilia-latex:lilia` and sign in to Lilia in the browser; a free account is enough. In the other Claude apps, Lilia is among the connectors. Then go on with what they asked. Don't write the paper without Lilia as if it had been compiled.

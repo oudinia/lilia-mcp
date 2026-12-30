@@ -2,6 +2,10 @@
 
 All notable changes to this documentation repository are listed here. The hosted MCP server is versioned separately; the “Server version” line records the server version these docs describe.
 
+## 2026-12-30
+
+- `lilia-latex` 1.0.1: says how to sign in the first time, and that MathType formulas are read from Word files.
+
 ## 2026-12-28
 
 - A Claude plugin in `plugins/lilia-latex`: the connector and five skills. MIT licence for this folder.
