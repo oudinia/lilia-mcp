@@ -17,7 +17,7 @@ You get a paper you can open and edit in Lilia, and files to take away: `.tex`, 
 
 ## What you need
 
-A free Lilia account: Claude asks you to sign in the first time. Some actions use Lilia credits; each answer says what it used, and [the page about credits](https://liliaeditor.com/credits) has the list.
+A free Lilia account. **The first time, sign in:** in Claude Code type `/mcp`, choose `plugin:lilia-latex:lilia` and follow the browser. In the other Claude apps, open Lilia among the connectors. Some actions use Lilia credits; each answer says what it used, and [the page about credits](https://liliaeditor.com/credits) has the list.
 
 ## What it runs, and where your text goes
 

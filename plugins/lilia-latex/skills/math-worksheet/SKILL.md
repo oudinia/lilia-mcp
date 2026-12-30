@@ -21,3 +21,7 @@ Keep it to what the class needs: the level's own notation, few words, one page w
 - The answers in one line, so that they can compare.
 - That today's date stands under the title, if it does.
 - What it used: each reply says how many Lilia credits. A sheet with its solutions can take most of a new account's starting credits. If they ask for several, say so before you begin the next.
+
+## If Lilia's tools aren't there
+
+Then the person hasn't signed in yet. Say so in one sentence, before anything else: in Claude Code they type `/mcp`, choose `plugin:lilia-latex:lilia` and sign in to Lilia in the browser; a free account is enough. In the other Claude apps, Lilia is among the connectors. Then go on with what they asked. Don't write the paper without Lilia as if it had been compiled.
