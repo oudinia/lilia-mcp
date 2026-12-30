@@ -5,6 +5,7 @@ All notable changes to this documentation repository are listed here. The hosted
 ## 2026-12-30
 
 - `lilia-latex` 1.0.1: says how to sign in the first time, and that MathType formulas are read from Word files.
+- `lilia-latex` 1.0.2: the two web addresses stand in the README, no longer inside the skills.
 
 ## 2026-12-28
 
