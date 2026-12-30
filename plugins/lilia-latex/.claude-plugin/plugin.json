@@ -1,7 +1,7 @@
 {
   "name": "lilia-latex",
   "displayName": "Lilia LaTeX",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Write papers, theses and maths worksheets in LaTeX without writing LaTeX: Word to LaTeX, journal formats, real references by DOI, compiled PDF and .tex files.",
   "author": { "name": "Lilia", "email": "contact@liliaeditor.com", "url": "https://liliaeditor.com" },
   "homepage": "https://liliaeditor.com",

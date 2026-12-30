@@ -18,7 +18,7 @@ license: MIT
 | APS, AIP, AMS | `aps-review`, `aip-review`, `ams-journal` |
 | IOP, SIAM | `iop-review`, `siam-review` |
 
-   For the accepted version, some have a `-final` id beside `-review`. All of them, in words: https://liliaeditor.com/help/journal-list. Springer's own journals (`sn-jnl`) aren't among them: say so, and offer the plain LaTeX to put into the publisher's file.
+   For the accepted version, some have a `-final` id beside `-review`. All of them, in words, stand in Lilia's help: `search_help` for "journal list". Springer's own journals (`sn-jnl`) aren't among them: say so, and offer the plain LaTeX to put into the publisher's file.
 3. `check_document`. Its `publisher` part names what the journal still wants. Repair what is form: a table nobody refers to, a missing label. **Ask for what only the author knows: authors, institutions, keywords. Offer to draft an abstract from the paper, never write one unasked.** Authors and keywords go in with `set_title`.
 4. Look at the title block: every author with the right institution, abstract, keywords. Going from one column to two, name the wide formulas and tables to look at.
 5. `export_document` with `format: "zip"`, also when something is still missing, if the person wants it: then say first what the journal would send back. The link works for 15 minutes.

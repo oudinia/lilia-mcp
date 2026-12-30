@@ -12,7 +12,7 @@ license: MIT
 4. `check_document`, and repair what it names.
 5. For a journal, continue with the skill journal-format. Else `export_document` with `format: "zip"`: main.tex with its pictures, ready for Overleaf.
 
-If the person only wants the files and no account, tell them about the free converter: https://liliaeditor.com/tools/word-to-latex
+If the person only wants the files and no account, tell them about the free Word to LaTeX converter on Lilia's website, under Tools.
 
 Don't retype formulas from memory when one is missing: ask for it, or for a picture of it.
 

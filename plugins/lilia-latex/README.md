@@ -27,4 +27,4 @@ What Claude writes into your paper, and the files you give it to import, are sen
 
 ## Help
 
-[Help articles](https://liliaeditor.com/help) · [How to connect Claude](https://liliaeditor.com/help/connect-claude) · contact@liliaeditor.com
+[Help articles](https://liliaeditor.com/help) · [How to connect Claude](https://liliaeditor.com/help/connect-claude) · [All journals](https://liliaeditor.com/help/journal-list) · [Word to LaTeX without an account](https://liliaeditor.com/tools/word-to-latex) · contact@liliaeditor.com
