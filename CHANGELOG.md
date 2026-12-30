@@ -6,6 +6,7 @@ All notable changes to this documentation repository are listed here. The hosted
 
 - `lilia-latex` 1.0.1: says how to sign in the first time, and that MathType formulas are read from Word files.
 - `lilia-latex` 1.0.2: the two web addresses stand in the README, no longer inside the skills.
+- `lilia-latex` 1.0.3: says where the list of journals really is.
 
 ## 2026-12-28
 
